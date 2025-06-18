@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asset Impression Tracking Demo</title>
+    <script src="../../lib/core.js"></script>
+    <script src="../../lib/tracking.js"></script>
+    <script src="../../lib/personalisation.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            padding-bottom: 200px; /* Space for floating panel */
+        }
+        .instructions {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: block;
+            margin: 40px auto;
+        }
+        .tracking-panel {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 20px;
+            max-height: 200px;
+            overflow-y: auto;
+            font-family: monospace;
+        }
+        .tracking-panel h3 {
+            margin-top: 0;
+            color: #00ff00;
+        }
+        .tracking-request {
+            margin: 5px 0;
+            padding: 5px;
+            border-left: 3px solid #00ff00;
+        }
+        .tracking-request.sent {
+            border-left-color: #ff9900;
+            color: #ff9900;
+        }
+        .filler {
+            height: 800px;
+            background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+            margin: 20px 0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="instructions">
+            <h2>Asset Impression Tracking Demo</h2>
+            <p>This demo shows how asset impressions are tracked as you scroll through the page.</p>
+            <p><strong>Instructions:</strong></p>
+            <ol>
+                <li>Wait 5 seconds on this page to see the initial tracking request</li>
+                <li>Scroll down slowly to see new assets come into view</li>
+                <li>Watch the tracking panel at the bottom to see queued and sent requests</li>
+            </ol>
+        </div>
+
+        <!-- First Image -->
+        <img src="../img/headphones.jpg" alt="Premium Headphones">
+
+        <!-- Filler Content -->
+        <div class="filler">
+            Scroll down to see more assets...
+        </div>
+
+        <!-- Second Image -->
+        <img src="../img/earbuds.jpg" alt="Wireless Earbuds">
+
+        <!-- Filler Content -->
+        <div class="filler">
+            Keep scrolling for the final asset...
+        </div>
+
+        <!-- Third Image -->
+        <img src="../img/professional.jpg" alt="Professional Headphones">
+    </div>
+    <div class="tracking-panel">
+        <h3>Tracking Requests</h3>
+        <div id="tracking-info">
+            <!-- Tracking info will be displayed here -->
+        </div>
+    </div>
+    <script src="demo.js"></script>
+</body>
+</html> 

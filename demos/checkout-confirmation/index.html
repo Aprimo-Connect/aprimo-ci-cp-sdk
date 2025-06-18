@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Confirmation Demo</title>
+    <script src="../../lib/core.js"></script>
+    <script src="../../lib/tracking.js"></script>
+    <script src="../../lib/personalisation.js"></script>
+    <style>
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .confirmation {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .order-summary {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: white;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .order-total {
+            margin-top: 20px;
+            text-align: right;
+            font-weight: bold;
+        }
+        .tracking-info {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Checkout Confirmation</h1>
+        <div class="confirmation">
+            <h2>Thank you for your order!</h2>
+            <p>Order #: <span id="order-id">ORD123456</span></p>
+            
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="order-items">
+                    <!-- Order items will be populated here -->
+                </div>
+                <div class="order-total">
+                    Total: $<span id="order-total">0.00</span>
+                </div>
+            </div>
+        </div>
+        <div id="tracking-info" class="tracking-info">
+            <!-- Tracking information will be displayed here -->
+        </div>
+    </div>
+    <script src="demo.js"></script>
+</body>
+</html> 
