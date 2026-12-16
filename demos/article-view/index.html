@@ -1,69 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Article View Tracking Demo</title>
     <script src="../../lib/core.js"></script>
     <script src="../../lib/tracking.js"></script>
     <script src="../../lib/personalisation.js"></script>
     <style>
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        .article {
-            margin-top: 20px;
-        }
-        .article-header {
-            margin-bottom: 20px;
-        }
-        .article-header h1 {
-            margin: 0 0 10px 0;
-        }
-        .article-meta {
-            color: #666;
-            font-size: 0.9em;
-        }
-        .article-content {
-            line-height: 1.6;
-        }
-        .article-content img {
-            max-width: 100%;
-            height: auto;
-            margin: 20px 0;
-        }
-        .tracking-info {
-            margin-top: 20px;
-            padding: 15px;
-            background-color: #f8f9fa;
-            border-radius: 4px;
-        }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .article {
+        margin-top: 20px;
+      }
+      .article-header {
+        margin-bottom: 20px;
+      }
+      .article-header h1 {
+        margin: 0 0 10px 0;
+      }
+      .article-meta {
+        color: #666;
+        font-size: 0.9em;
+      }
+      .article-content {
+        line-height: 1.6;
+      }
+      .article-content img {
+        max-width: 100%;
+        height: auto;
+        margin: 20px 0;
+      }
+      .tracking-info {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #f8f9fa;
+        border-radius: 4px;
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <div class="container">
-        <article class="article" id="blog-post" 
-            data-article-code="future-of-audio-technology">
-            <header class="article-header">
-                <h1>The Future of Audio Technology</h1>
-                <div class="article-meta">
-                    <span>Published: March 15, 2024</span>
-                    <span> | </span>
-                    <span>Author: John Doe</span>
-                </div>
-            </header>
-            <div class="article-content">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-            </div>
-        </article>
-        <div id="tracking-info" class="tracking-info">
-            <!-- Tracking information will be displayed here -->
+      <article class="article" id="blog-post" data-article-code="future-of-audio-technology">
+        <header class="article-header">
+          <h1>The Future of Audio Technology</h1>
+          <div class="article-meta">
+            <span>Published: March 15, 2024</span>
+            <span> | </span>
+            <span>Author: John Doe</span>
+          </div>
+        </header>
+        <div class="article-content">
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
         </div>
+      </article>
+      <div id="tracking-info" class="tracking-info">
+        <!-- Tracking information will be displayed here -->
+      </div>
     </div>
     <script src="demo.js"></script>
-</body>
-</html> 
+  </body>
+</html>
